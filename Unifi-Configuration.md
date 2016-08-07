@@ -1,6 +1,6 @@
 Unifi router commands and information
 
-#Add new hostname to `etc/hosts` and `dnsmasq`
+#Add new hostname to /etc/hosts and dnsmasq
 ```bash
 configure
 set system static-host-mapping host-name <hostname> inet <ip>
