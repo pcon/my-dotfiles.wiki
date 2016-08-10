@@ -1,3 +1,3 @@
 This is a brain dump for various bits and bobs of knowledge
 
-[unifi](unifi)
+[unifi](Unifi-Configuration)
